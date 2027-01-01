@@ -30,7 +30,11 @@ pip install -r requirements.txt
 python air_strings.py
 ```
 
-Choose **Play with camera** or **Play with mouse** on the start screen. The first time you turn the camera on, the app downloads a hand tracking model (about 8 MB), so you need an internet connection once. The camera image is processed on your computer and is never uploaded.
+This is the start screen:
+
+![Start screen with the title Air Strings, the buttons Play with camera and Play with mouse, and a harp of eight strings](images/start.png)
+
+Choose **Play with camera** or **Play with mouse**. The first time you turn the camera on, the app downloads a hand tracking model (about 8 MB), so you need an internet connection once. The camera image is processed on your computer and is never uploaded.
 
 ![The app without a camera: a ready-made harp and a new string being stretched](images/play.png)
 
