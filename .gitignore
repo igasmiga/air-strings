@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# hand tracking model, downloaded on first use
+hand_landmarker.task
+hand_landmarker.task.part
+# editor tooling
+.github/modernize/
