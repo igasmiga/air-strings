@@ -24,8 +24,8 @@ Contents: [Video guide](#what-happens-in-the-video) · [Getting started](#gettin
 You need Python 3.11 or 3.12 (the versions it was tested with). A webcam is optional, because everything also works with a mouse.
 
 ```
-git clone https://github.com/igasmiga/Air-string.git
-cd Air-string
+git clone https://github.com/igasmiga/Air-strings.git
+cd Air-strings
 pip install -r requirements.txt
 python air_strings.py
 ```
